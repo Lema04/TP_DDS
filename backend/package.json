@@ -1,0 +1,37 @@
+{
+  "name": "@tpi/desarrollosoftware-2024",
+  "version": "1.0.0",
+  "description": "Backend TPI",
+  "main": "app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "npx nodemon app.js",
+    "lint": "eslint .",
+    "lint:fix": "eslint --fix .",
+    "test": "set PORT=0 && node --experimental-vm-modules node_modules/jest/bin/jest.js --detectOpenHandles --force-exit"
+  },
+  "author": "Grupo Martos-Pavon-Varas-Varengo",
+  "license": "ISC",
+  "devDependencies": {
+    "@eslint/eslintrc": "^3.0.2",
+    "@eslint/js": "^9.0.0",
+    "@types/jest": "^29.5.12",
+    "eslint": "^8.57.0",
+    "eslint-config-airbnb-base": "^15.0.0",
+    "eslint-plugin-import": "^2.29.1",
+    "globals": "^15.0.0",
+    "jest": "^29.7.0",
+    "nodemon": "^3.1.0",
+    "supertest": "^7.0.0"
+  },
+  "dependencies": {
+    "@jest/globals": "^29.7.0",
+    "bcrypt": "^5.1.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "sequelize": "^6.37.3",
+    "sqlite3": "^5.1.7"
+  }
+}
